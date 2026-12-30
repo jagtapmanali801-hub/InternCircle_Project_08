@@ -1,0 +1,10 @@
+InternCircle Project 08 — Expense Tracker
+Sample data totals
+
+Food: Rs. 850.00 + Rs. 420.00 = Rs. 1,270.00
+Travel: Rs. 500.00
+Bills: Rs. 1,200.00
+Shopping: Rs. 180.00
+Overall total: Rs. 1,270.00 + Rs. 500.00 + Rs. 1,200.00 + Rs. 180.00 = Rs. 3,150.00
+
+These are the expected totals for the five starter entries in main.dart.
